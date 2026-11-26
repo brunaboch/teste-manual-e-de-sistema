@@ -1,0 +1,30 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Cache do Python e do pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Artefatos do Playwright
+test-results/
+playwright-report/
+traces/
+videos/
+screenshots/
+
+# Cobertura e relatórios
+.coverage
+htmlcov/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
